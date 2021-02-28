@@ -1,1 +1,1 @@
-Welcome to the AtlancraftReforged wiki!
+# Welcome to the AtlancraftReforged **wiki!**
