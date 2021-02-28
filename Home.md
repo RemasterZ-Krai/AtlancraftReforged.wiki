@@ -1,4 +1,4 @@
-# Welcome to the AtlanCraftReforged **wiki!**
+# Welcome to the AtlanCraft Reforged **wiki!**
 
 **Server IP :** atlancraft.apexmc.co
 
